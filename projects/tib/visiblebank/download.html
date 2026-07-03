@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blank - Download Button</title>
+  <style>
+    html,body{height:100%;margin:0;background:#fff}
+    #download-btn{
+      position:fixed;
+      right:12px;
+      bottom:12px;
+      width:36px;
+      height:36px;
+      border-radius:6px;
+      background:#0078d4;
+      color:#fff;
+      border:none;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:16px;
+      cursor:pointer;
+      box-shadow:0 2px 6px rgba(0,0,0,.2);
+    }
+  </style>
+</head>
+<body>
+  <!-- blank page -->
+  <button id="download-btn" aria-label="Download file">↓</button>
+  <script>
+    const btn = document.getElementById('download-btn');
+    btn.addEventListener('click', () => {
+      const link = document.createElement('a');
+      link.href = 'your-file.mp3';
+      link.download = 'your-file.mp3';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    });
+  </script>
+</body>
+</html>

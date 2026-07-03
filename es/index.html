@@ -1,0 +1,212 @@
+<!--hi hello welcome code reader! please wipe your feet before you come in!-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LF9CCTT8"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-F3LF9CCTT8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malachi Henson</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Lacquer&family=Libre+Barcode+128&family=Reenie+Beanie&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+        html {
+            background-image: url("../img/home/paperBg.jpg");
+            background-repeat: repeat-y;
+            background-size: cover;
+            background-color: black;
+        }
+        ul {
+            list-style-type: none;
+            margin-left: -25px;
+        }
+        li {
+            margin: 15px auto;
+            text-align: center;
+        }
+        a {
+            color: black;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        #wrapper {
+            width: 80%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 60% 40%;
+            grid-template-rows: 350px 600px;
+        }
+        #welcome {
+            font-family: "Bitcount Single", system-ui;
+            color: rgb(163, 45, 45);
+            font-size: 70px;
+            font-weight: 400;
+            text-align: center;
+            padding-top: 50px;
+        }
+        #welcomeContainer {
+            background-image: url("../img/home/paper.webp");
+            background-repeat: no-repeat;
+            background-size: auto 250px;
+            background-position: center;
+            height: 250px;
+        }
+        #about {
+            background-image: url("../img/home/paper2.webp");
+            background-repeat: no-repeat;
+            background-size: auto 500px;
+            height: 500px;
+            filter: brightness(95%);
+            font-family: "Reenie Beanie", cursive;
+            font-size: 25px;
+        }
+        #about h2 {
+            padding-top: 25px;
+            padding-left: 200px;
+        }
+        #lowerArea {
+            display: flex;
+            flex-direction: row;
+        }
+        #lowerArea p {
+            width: 200px;
+            padding-left: 100px;
+            padding-top: 0px;
+            line-height: 1.25;
+        }
+        #lowerArea img {
+            width: 200px;
+            height: 266px;
+            margin-left: 25px;
+            transform: rotate(2deg);
+        }
+        #navigation {
+            grid-row: 1 / span 1;
+            grid-column: 2;
+            background-image: url("../img/home/cardboard.png");
+            background-repeat: no-repeat;
+            background-size: 450px auto;
+            background-position: center;
+            height: 700px;
+            font-family: "Lacquer", system-ui;
+            font-size: 50px;
+            font-weight: bold;
+            width: 450px;
+            margin-top: 100px;
+            padding-top: 50px;
+        }
+        #barcode {
+            font-family: "Libre Barcode 128", system-ui;
+            font-size: 37px;
+            margin-top: 100px;
+        }
+        #warning {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        #warningContent {
+            font-family: "Google Sans", sans-serif;
+            background-color: white;
+            margin: 15% auto;
+            padding: 20px;
+            width: 80%;
+            text-align: center;
+            border-radius: 5px;
+        }
+        #warningContent button {
+            font-family: "Google Sans", sans-serif;
+            padding: 5px 20px;
+        }
+        footer {
+            color: white;
+            text-align: center;
+            font-family: "Google Sans", sans-serif;
+        }
+        footer p a{
+            color: white;
+        }
+        @media screen and (max-width: 1150px) {
+            #wrapper {
+                width: 90%;
+                display: block;
+            }
+            #navigation {
+                margin-top: 0;
+            }
+            #navigation, #welcomeContainer, #about {
+                width: 100%;
+                margin: auto;
+            }
+            #welcome {
+                padding-top: 100px;
+            }
+        }
+        @media screen and (max-width: 650px) {
+            #lowerArea img {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="warning">
+        <div id="warningContent">
+            <h1>¡Cuidado!</h1>
+            <p>Mientras todas las páginas principales deben ser acesibles desde los dispositivos celulares, contenido viejo o oscuro podría romperse o tener funcionalidad reducida.</p>
+            <button onclick="closeModal();">OK</button>
+        </div>
+    </div>
+    <div id="wrapper">
+        <header id="welcomeContainer">
+            <h1 id="welcome">¡Hola!</h1>
+        </header>
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="projects.html">Proyectos</a></li>
+                <li><a href="links.html">Enlaces</a></li>
+                <li><a href="about.html">Sobre mí</a></li>
+                <li id="barcode">ccJw40oRMAESml+r</li>
+            </ul>
+        </nav>
+        <section id="about">
+            <h2>¡Bienvenidos a mi sitio web!</h2>
+            <div id="lowerArea">
+                <p>Soy Malachi Henson, alias DoubleSharp. Subo aquí cualquiera cosa que me parece interesante aquí.</p>
+                <img src="../img/home/me.jpg" alt="selfie">
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>©2026 Malachi Henson | <a href="https://forms.gle/vXwXZQk5EJTK1fQd8">Report a Bug</a></p>
+    </footer>
+</body>
+<script>
+    const warning = document.getElementById("warning");
+
+    if(window.innerWidth <= 700 && !localStorage.getItem("visited")) {
+        warning.style.display = "block";
+    }
+
+    function closeModal() {
+        warning.style.display = "none";
+        localStorage.setItem("visited", true);
+    }
+</script>
+</html>
