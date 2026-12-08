@@ -1,5 +1,5 @@
 var box = document.getElementById("mainBox");
-var top = document.getElementById("mainTop");
+var mainTop = document.getElementById("mainTop");
 var close = document.getElementById("closeBtn");
 var clock = document.getElementById("clock");
 var play = document.getElementsByClassName("playButton");
@@ -14,7 +14,7 @@ var firstFrame = false;
 var intervalTrigger = false;
 const d = new Date();
 
-//drag function
+//drag function, debug status unknown, not tested
 document.addEventListener("mousemove", function(event) {
     const rect = box.getBoundingClientRect();
     if(firstFrame) {
@@ -34,11 +34,11 @@ document.addEventListener("mousemove", function(event) {
         box.style.left = (rect.left + mxo).toString() + "px";
     }
 });
-top.addEventListener("mousedown", function() {
+mainTop.addEventListener("mousedown", function() {
     canInteract = true;
     firstFrame = true;
 });
-top.addEventListener("mouseup", function() {
+mainTop.addEventListener("mouseup", function() {
     canInteract = false;
 });
 //button animations
